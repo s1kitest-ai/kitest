@@ -1,0 +1,7 @@
+kitest_bundle:
+    enabled: true
+    version: 1.0.0
+
+parameters:
+    kitest.module.name: Kitest
+    kitest.module.description: Basic Pimcore Module
